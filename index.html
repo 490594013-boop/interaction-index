@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="按周查阅 AI 交互设计文章、编辑精选和 GitHub Agent Skills。">
+<title>交互索引 · AI 设计资料库</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="mast"><div class="wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">✳</span> 交互索引</a></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="title">
+<div><p class="eyebrow">INTERACTION INDEX</p><h1 id="title">AI 交互设计<span>资料库</span></h1><p class="intro">每周梳理 AI 交互设计的新案例和工作流，随手查阅高星 Agent Skills。</p></div>
+<div class="art" aria-hidden="true"><i></i><i></i><i></i><b>✦</b></div>
+</section>
+<section aria-label="资料筛选">
+<div class="workspace">
+<aside aria-label="筛选条件">
+<h2 class="filter-label">主题标签</h2><div id="tags" class="chips"></div>
+<button id="reset" class="reset" type="button">清除筛选</button>
+</aside>
+<div><div class="result-head"><h2>全部资料</h2><span id="count" role="status"></span></div>
+<div id="results"></div></div>
+</div>
+</section>
+</main>
+<footer class="wrap">每周按北京时间周一至周日划分，仅展示已结束的周。文章按发布日期归周，标有「周刊收录」的条目使用周刊日期。Skill 按收录周归档，星标为 GitHub 仓库快照。</footer>
+</body></html>
